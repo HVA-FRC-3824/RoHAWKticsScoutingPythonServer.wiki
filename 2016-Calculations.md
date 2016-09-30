@@ -1,7 +1,7 @@
 * These are the calculations that 1678 made. They can be used when thinking about calculations for future years
 
 ## First Pick Ability
-fpa(X) = S<sub>p</sub>(A) + 25 * cC(A) + 20 * cB(A)
+![equation](https://github.com/HVA-FRC-3824/RoHAWKticsScoutingPythonServer/wiki/first_pick_ability.jpg)
 - S<sub>p</sub>(A) - predicted score for alliance A
 - cC(A) - chance of capture for alliance A
 - cB(A) - chance of breach for alliance A
@@ -69,6 +69,17 @@ sA(T) = 5 * dCT(T) + 15 * dST(T)
 - dST(T) - \# of times team T scaled
 
 ### Capture Chance
+
+The capture chance for alliance A uses the cumulative distbution function for a normal distribution:
+![equation](https://github.com/HVA-FRC-3824/RoHAWKticsScoutingPythonServer/wiki/cumulative_distribution_function_for_normal_distribution.jpg)
+
+- x - threshold value which in this case is the number of shots necessary to weaken the tower
+- ![equation](https://github.com/HVA-FRC-3824/RoHAWKticsScoutingPythonServer/wiki/mu.jpg) - mean of the sample
+![equation](https://github.com/HVA-FRC-3824/RoHAWKticsScoutingPythonServer/wiki/capture_mu_calculation_2016.jpg)
+ - hSA(T) - average high goal shots made in auto
+ - lSA(T) - average low goal shots made in auto
+ - hST(T) - average high goal shots made in teleop
+ - lST(T) - average low goal shots made in teleop
 
 ### Breach Chance
 
