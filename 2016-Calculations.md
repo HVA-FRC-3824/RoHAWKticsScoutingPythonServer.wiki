@@ -71,15 +71,19 @@ sA(T) = 5 * dCT(T) + 15 * dST(T)
 ### Capture Chance
 
 The capture chance for alliance A uses the cumulative distbution function for a normal distribution:
+
 ![equation](https://github.com/HVA-FRC-3824/RoHAWKticsScoutingPythonServer/wiki/cumulative_distribution_function_for_normal_distribution.jpg)
 
 - x - threshold value which in this case is the number of shots necessary to weaken the tower
-- ![equation](https://github.com/HVA-FRC-3824/RoHAWKticsScoutingPythonServer/wiki/mu.jpg) - mean of the sample
+- ![equation](https://github.com/HVA-FRC-3824/RoHAWKticsScoutingPythonServer/wiki/mu.jpg) - mean of the sample:
 ![equation](https://github.com/HVA-FRC-3824/RoHAWKticsScoutingPythonServer/wiki/capture_mu_calculation_2016.jpg)
  - hSA(T) - average high goal shots made in auto
  - lSA(T) - average low goal shots made in auto
  - hST(T) - average high goal shots made in teleop
  - lST(T) - average low goal shots made in teleop
+- ![equation](https://github.com/HVA-FRC-3824/RoHAWKticsScoutingPythonServer/wiki/sigma.jpg) - standard deviation of the sample which in this case:
+![equation](https://github.com/HVA-FRC-3824/RoHAWKticsScoutingPythonServer/wiki/capture_sigma_calculation_2016.jpg)
+
 
 ### Breach Chance
 
