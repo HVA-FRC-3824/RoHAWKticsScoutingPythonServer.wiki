@@ -84,6 +84,12 @@ The capture chance for alliance A uses the cumulative distbution function for a 
 - ![equation](https://github.com/HVA-FRC-3824/RoHAWKticsScoutingPythonServer/wiki/sigma.jpg) - standard deviation of the sample which in this case:
 ![equation](https://github.com/HVA-FRC-3824/RoHAWKticsScoutingPythonServer/wiki/capture_sigma_calculation_2016.jpg)
 
+These definition cause ![equation](https://github.com/HVA-FRC-3824/RoHAWKticsScoutingPythonServer/wiki/F_x_given_mu_sigma.jpg) to be the probability that A will not weaken the opposing alliance's tower.
+
+Intuitively the product of the three probabilities that each robot would challenge or scale; however, many teams will not challenge or scale the tower due to the focus on breaching. When these teams are placed on the same alliance as a team capable of weakening the tower, this team will do its best to ensure that all three robots end up on the batter at the end of the match.
+
+![equation](https://github.com/HVA-FRC-3824/RoHAWKticsScoutingPythonServer/wiki/capture_chance.jpg)
+- sC(T) - siegeConsistency of team T
 
 ### Breach Chance
 
