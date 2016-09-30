@@ -1,3 +1,5 @@
+
+***
 # Low Level Stats
 These are simple max, mins, averages, standard deviations, and totals.
 
@@ -7,8 +9,10 @@ This varies for each game. For a current year's calculation go to the page for t
 # Win Chance
 In order to determine the win chance of alliance A facing opposing alliance O, Welchs [t-test<sup>2</sup>](https://en.wikipedia.org/wiki/Welch%27s_t-test) is used.
 
+<p align="center">
+<img src="https://github.com/HVA-FRC-3824/RoHAWKticsScoutingPythonServer/wiki/t_test.jpg"/>
+</p>
 
-![equation](https://github.com/HVA-FRC-3824/RoHAWKticsScoutingPythonServer/wiki/t_test.jpg)
 
 - ![equation](https://github.com/HVA-FRC-3824/RoHAWKticsScoutingPythonServer/wiki/X_bar_1.jpg) - mean of the first sample which in this case is S<sub>p</sub>(A) for Alliance A
 - ![equation](https://github.com/HVA-FRC-3824/RoHAWKticsScoutingPythonServer/wiki/X_bar_2.jpg) - mean of the second sample which in this case is S<sub>p</sub>(O) for Alliance O
