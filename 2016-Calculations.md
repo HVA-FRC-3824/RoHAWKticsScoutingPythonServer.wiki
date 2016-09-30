@@ -25,7 +25,7 @@ fpa(X) = S<sub>p</sub>(A) + 25 * cC(A) + 20 * cB(A)
 
 - pda(T, dc) - predicted \# of times team T crosses the defense of category dc
 
-###### PDA
+###### PDC
 ![equation](https://github.com/HVA-FRC-3824/RoHAWKticsScoutingPythonServer/wiki/predicted_defense_cross_by_team.jpg)
 
 - pc(T, d) - predicted number of crossings for defense d
