@@ -7,7 +7,7 @@ fpa(X) = S<sub>p</sub>(A) + 25 * cC(A) + 20 * cB(A)
 - cB(A) - chance of breach for alliance A
 
 ### Predicted Score
-S<sub>p</sub>(A) = aDPT(A) + ![equation](https://github.com/HVA-FRC-3824/RoHAWKticsScoutingPythonServer/wiki/sum_auto_ability.jpg) + ![equation](https://github.com/HVA-FRC-3824/RoHAWKticsScoutingPythonServer/wiki/sum_shot_ability.jpg) + ![equation](https://github.com/HVA-FRC-3824/RoHAWKticsScoutingPythonServer/wiki/sum_siege_ability.jpg)
+![equation](https://github.com/HVA-FRC-3824/RoHAWKticsScoutingPythonServer/wiki/predicted_score.jpg)
 
 - aDPT(A) - predicted number of points alliance A receives from defense crossings
 - ![equation](https://github.com/HVA-FRC-3824/RoHAWKticsScoutingPythonServer/wiki/sum_auto_ability.jpg) - Auto Ability of team T
@@ -15,6 +15,38 @@ S<sub>p</sub>(A) = aDPT(A) + ![equation](https://github.com/HVA-FRC-3824/RoHAWKt
 - ![equation](https://github.com/HVA-FRC-3824/RoHAWKticsScoutingPythonServer/wiki/sum_siege_ability.jpg) - Siege Ability of team T
 
 #### Defense Crossings Points
+![equation](https://github.com/HVA-FRC-3824/RoHAWKticsScoutingPythonServer/wiki/defense_crossing_points.jpg)
+
+- dc - defense category
+- pca(A, dc) - predicted \# of times alliance A crosses the defense of category dc
+
+##### PCA
+![equation](https://github.com/HVA-FRC-3824/RoHAWKticsScoutingPythonServer/wiki/predicted_defense_cross_by_alliance.jpg)
+
+- pda(T, dc) - predicted \# of times team T crosses the defense of category dc
+
+###### PDA
+![equation](https://github.com/HVA-FRC-3824/RoHAWKticsScoutingPythonServer/wiki/predicted_defense_cross_by_team.jpg)
+
+- pc(T, d) - predicted number of crossings for defense d
+
+The predicted number of crossings for defense d is more difficult to define. Intuitively, this would simply be
+the average of the number of times that team T has crossed d in previous matches. However, at low numbers of
+observations, such as when a team has only faced a defense once or twice, there will be a significant error in this
+assumption. For example, if T plays with teams that are great at crossing the portcullis in the only matches where T
+faces the portcullis, T may average zero crosses of the portcullis even if T is capable of crossing the portcullis.
+
+In order to account for this, we assume a correlation between a team’s ability to cross d and their ability to cross
+the other defenses. If T crosses the other eight defenses more times than any other robot in the competition, it is
+likely that it will be good at crossing the ninth defense, even if it has not shown the ability.
+
+![equation](https://github.com/HVA-FRC-3824/RoHAWKticsScoutingPythonServer/wiki/defense_assumption.jpg)
+
+- N(T, d) - prediction for number of crossings for defense d based on the above assumption
+- ![equation](https://github.com/HVA-FRC-3824/RoHAWKticsScoutingPythonServer/wiki/average_defense_crossings.jpg)
+ - average number of defense crossings of defense d for all of the robots in the competition
+- ![equation](https://github.com/HVA-FRC-3824/RoHAWKticsScoutingPythonServer/wiki/theta_t.jpg)
+ - measure of how much better at crossing team T is better than the other robots in the competition
 
 #### Auto Ability
 aA(T) = 10 * hSA(T) + 5 * lSA(T) + 2 * dRA(T) + CDA(T))
