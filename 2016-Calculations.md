@@ -92,6 +92,22 @@ Intuitively the product of the three probabilities that each robot would challen
 - sC(T) - siegeConsistency of team T
 
 ### Breach Chance
+Most alliances have the capability to successfully perform a breach. The difficulty is more a result of prioritizing and coordinating.
+
+A team practiced in achieving a breach will most likely cause the alliance to perform a breach.
+![equation](https://github.com/HVA-FRC-3824/RoHAWKticsScoutingPythonServer/wiki/breach_chance.jpg)
+- bP(T) - breach percentage of team T
+
+## Predicted Ranking Points
+![equation](https://github.com/HVA-FRC-3824/RoHAWKticsScoutingPythonServer/wiki/predicted_ranking_points.jpg)
+
+## Predicted Seed
+Predicted Seed can be calculated by sorting teams by their predicted total number of Ranking Points pRS<sub>total</sub>(T).
+In order to maximize the accuracy of the prediction only unplayed matches use the predicted ranking points.
+![equation](https://github.com/HVA-FRC-3824/RoHAWKticsScoutingPythonServer/wiki/predicted_seed.jpg)
+
+In the case of ties the second tiebreaker of auto points and third tiebreaker of siege points are used. Similar logic for played and unplayed matches
+are used for auto points and siege points.
 
 ## Standard Deviation of Predicted Score
 
