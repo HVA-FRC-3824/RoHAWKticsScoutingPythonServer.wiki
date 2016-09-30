@@ -89,7 +89,7 @@ These definition cause ![equation](https://github.com/HVA-FRC-3824/RoHAWKticsSco
 Intuitively the product of the three probabilities that each robot would challenge or scale; however, many teams will not challenge or scale the tower due to the focus on breaching. When these teams are placed on the same alliance as a team capable of weakening the tower, this team will do its best to ensure that all three robots end up on the batter at the end of the match.
 
 ![equation](https://github.com/HVA-FRC-3824/RoHAWKticsScoutingPythonServer/wiki/capture_chance.jpg)
-- sC(T) - siegeConsistency of team T
+- sC(T) - siegeConsistency of team T (sum of challenges and scales over number of matches)
 
 ### Breach Chance
 Most alliances have the capability to successfully perform a breach. The difficulty is more a result of prioritizing and coordinating.
@@ -104,6 +104,7 @@ A team practiced in achieving a breach will most likely cause the alliance to pe
 ## Predicted Seed
 Predicted Seed can be calculated by sorting teams by their predicted total number of Ranking Points pRS<sub>total</sub>(T).
 In order to maximize the accuracy of the prediction only unplayed matches use the predicted ranking points.
+
 ![equation](https://github.com/HVA-FRC-3824/RoHAWKticsScoutingPythonServer/wiki/predicted_seed.jpg)
 
 In the case of ties the second tiebreaker of auto points and third tiebreaker of siege points are used. Similar logic for played and unplayed matches
