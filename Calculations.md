@@ -34,3 +34,4 @@ wC(A) = T(t|v)
 
 - ![equation](https://github.com/HVA-FRC-3824/RoHAWKticsScoutingPythonServer/wiki/dof_var_1.jpg) - the degrees of freedom for the first variance)
 - ![equation](https://github.com/HVA-FRC-3824/RoHAWKticsScoutingPythonServer/wiki/dof_var_2.jpg) - the degrees of freedom for the second variance
+
