@@ -25,8 +25,16 @@ aA(T) = 10 * hSA(T) + 5 * lSA(T) + 2 * dRA(T) + CDA(T))
 - CDA(T) - 5 * number of defense crosses
 
 #### Teleop Shot Ability
+tSA(T) = 5 * hST(T) + 2 * lST(T)
+
+- hST(T) - \# of high goal shots made in Teleop by team T
+- lST(T) - \# of low goal shots made in Teleop by team T
 
 #### Siege Ability
+sA(T) = 5 * dCT(T) + 15 * dST(T)
+
+- dCT(T) - \# of times team T challenged
+- dST(T) - \# of times team T scaled
 
 ### Capture Chance
 
