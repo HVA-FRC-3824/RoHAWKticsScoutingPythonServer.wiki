@@ -5,6 +5,6 @@
 Determines the probability that a value with be within the range from 0 to a threshold x.
 
 ## Welch's t-test<sup>2</sup>
-![equation](https://github.com/HVA-FRC-3824/RoHAWKticsScoutingPythonServer/wiki/t_test.jpg")
+![equation](https://github.com/HVA-FRC-3824/RoHAWKticsScoutingPythonServer/wiki/t_test.jpg)
 
 This is used in the win chance calculation.
