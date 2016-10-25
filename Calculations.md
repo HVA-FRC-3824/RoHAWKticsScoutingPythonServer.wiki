@@ -3,7 +3,7 @@
 # Low Level Stats
 These are simple max, mins, averages, standard deviations, and totals.
 
-# Predicted Score
+# Predicted Score (S<sub>p</sub>)
 This varies for each game. For a current year's calculation go to the page for that year.
 
 # Win Chance
