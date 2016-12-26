@@ -1,13 +1,19 @@
+sudo apt-get install git
+
 sudo apt-get install python-scipy
 
 sudo apt-get install bluetooth
 
-sudo pip install requests
+sudo apt-get install vim-nox
 
-sudo pip install python-firebase
+sudo apt-get install pip3
 
-sudo pip install pygooglevoice
+sudo pip3 install requests
 
-sudo pip install pyserial
+sudo pip3 install python-firebase
 
-sudo pip install pybluez
+sudo pip3 install pygooglevoice
+
+sudo pip3 install pyserial
+
+sudo pip3 install pybluez
