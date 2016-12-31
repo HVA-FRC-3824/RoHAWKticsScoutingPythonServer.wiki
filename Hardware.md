@@ -8,5 +8,5 @@
 | Amazon | [Battery](https://www.amazon.com/AmazonBasics-Portable-Power-Bank-000/dp/B00ZQ4JQAA/ref=sr_1_12?ie=UTF8&qid=1483135240&sr=8-12&keywords=portable%2Bbattery&th=1) | $29.99 | 2 | $59.98 | |
 | Amazon | [Micro USB cable (x3)](https://www.amazon.com/Zojoro-charging-Android-Devices-Motorola/dp/B01KNX2XHG/ref=sr_1_3?ie=UTF8&qid=1483136127&sr=8-3&keywords=micro+usb+cable) | $9.99 | 1 | $9.99 | |
 | Amazon | USB to Barrel Jack [3.5mm](https://www.amazon.com/CableDeconn-1-35-Barrel-Power-Cable/dp/B01F1VT2X8/ref=sr_1_1?ie=UTF8&qid=1483136708&sr=8-1-spons&keywords=usb+to+barrel+jack&psc=1) or [5.5mm](https://www.amazon.com/CableDeconn-Volt-Barrel-Power-Cable/dp/B012VLKXKM/ref=sr_1_2?ie=UTF8&qid=1483136708&sr=8-2-spons&keywords=usb+to+barrel+jack&psc=1) | $4.99 | 2 | $9.98 | Which one depends on usb hub |
-| Amazon | [3G Dongle](https://www.amazon.com/Huawei-E303-USB-Modem-White/dp/B009A9OT1I/ref=sr_1_4?ie=UTF8&qid=1483139822&sr=8-4&keywords=huawei+E303) | $39.00 | 2 | $78.00 | |
-Total Cost: $417.51 + tax
+
+Total Cost: $339.51 + tax
